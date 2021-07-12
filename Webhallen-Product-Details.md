@@ -1,4 +1,9 @@
-From product page [Here](https://www.webhallen.com/se/product/323141-Corsair-H100i-Elite-Capellix-iCUE-RGB-240mm)
+# Product details json object
+
+These are the product details retrieved on a detailed product display page.
+
+## From product page [Here](https://www.webhallen.com/se/product/323141-Corsair-H100i-Elite-Capellix-iCUE-RGB-240mm)
+
 ```json {
    "product": {
       "id": 323141,
