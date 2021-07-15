@@ -1,9 +1,7 @@
 
 This is v0.1 of the IAM API.
 
-* The goal is to have a separate application for identification.
-* This application is deployed, and have two endpoints at the moment.
-* A Postman config file will be posted in teams with 4 calls, ie how to acquire a token, and how to use the token in the WebShop app
+A Postman config file is posted in teams with 4 calls, ie how to acquire a token, and how to use the token in the WebShop app
 
 
 
