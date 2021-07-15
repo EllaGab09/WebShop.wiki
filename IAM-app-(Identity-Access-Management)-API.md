@@ -1,34 +1,34 @@
-PRELIMINARY 
 
-* I think we can have auth as a separate app/service
-* Im having some deployment problems with iam-app, below is work in progress. 
-* Roles will be included in the token in the next version.
-* Postman config file will be posted in teams.
+This is v0.1 of the IAM API.
+
+* The goal is to have a separate application for identification.
+* This application is deployed, and have two endpoints at the moment.
+* A Postman config file will be posted in teams with 4 calls, ie how to acquire a token, and how to use the token in the WebShop app
 
 
 
 ---------------------------
 Endpoint 1:
-GET
-https://webshop-iam-01.azurewebsites.net/api/Values/getToken60s
+POST
+https://iam20210715143921.azurewebsites.net/api/Values/getToken60s
 Body
 {
   "email": "test@test.com",
   "password": "test"
 }
 
-Reply with a token that is valid for 60 seconds
+Reply is a token that is valid for 60 seconds
 ---------------------------
 Endpoint 2:
-GET
-https://webshop-iam-01.azurewebsites.net/api/Values/getToken7Days
+POST
+https://iam20210715143921.azurewebsites.net/api/Values/getToken7Days
 Body
 {
   "email": "dev@dev.com",
   "password": "dev"
 }
 
-Reply with a token that is valid for 7 days
+Reply is a token that is valid for 7 days
 ---------------------------
 
 
