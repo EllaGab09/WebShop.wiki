@@ -23,7 +23,7 @@
 
 ## Notes:
 
-Note 1: Roles/claims will be imbedded into the token, they can be read by IAM or WebShop. If FrontEnd need Roles they are sent as a IEnumerable<string>
+Note 1: Roles/claims will be imbedded into the token, they can be read by IAM or WebShop. If FrontEnd need Roles they are sent as a IEnumerable<sträng>
 
 Note 2: Logout is tricky with token. Logout is optional and not included below.
 
@@ -35,6 +35,7 @@ Note 5: Users can not change their own password, only root can change users at t
 
 Note 6: If the body has data or a token is in the header, we have to use the POST verb, ie all of below is POST.
 
+Note 7: Username is always the email, ie username and email will always be identical in the EF-Identity db.
 ---------------------
 
 ## 1:
@@ -227,7 +228,7 @@ POST
 
 {
 
-	"username":"string"
+	"email":"string"
 
 }
 
@@ -237,7 +238,7 @@ Returns:
 
 {
 
-	"username":"string",
+	"email":"string",
 	"password": "string,
 	"roles":["User", "Admin"] 	//could be more roles
 
@@ -263,7 +264,7 @@ POST
 
 {
 
-	"username":"string",
+	"email":"string",
 	"password": "string,
 	"roles":["User", "Admin", "Root"] 	//could be any mix of roles.
 
