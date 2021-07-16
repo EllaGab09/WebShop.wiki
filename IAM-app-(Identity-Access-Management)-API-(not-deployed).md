@@ -36,6 +36,7 @@ Note 5: Users can not change their own password, only root can change users at t
 Note 6: If the body has data or a token is in the header, we have to use the POST verb, ie all of below is POST.
 
 Note 7: Username is always the email, ie username and email will always be identical in the EF-Identity db.
+
 ---------------------
 
 ## 1:
