@@ -2,7 +2,7 @@
 # IAM Api EndPoints:
 
 
-## Summary: There are 8 endpoints during dev.
+## Summary: There are 9 endpoints during dev.
 
 1: /api/Values/GetToken60s				//only dev thing, will be removed
 
@@ -33,7 +33,7 @@ Note 3: There are 5 possible roles, where each user can have one or many roles. 
 
 Note 4: Admin can change things in WebShop, ie orders. root can change users in IAM ie user roles.
 
-Note 5: Users can not change their own password.
+Note 5: Users can not change their password.
 
 Note 6: If the body has data or a token is in the header, we have to use the POST verb, ie all of below is POST.
 
@@ -172,9 +172,6 @@ POST
 Returns: 
 
 {
-
-	 "email": "string",		//Mirror POST data, for future usage	
-	 "password": "string"		//Mirror POST data, for future usage
 
 }
 
