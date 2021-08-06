@@ -2,11 +2,7 @@
 # IAM Api EndPoints:
 
 
-## Summary: There are 9 endpoints during dev.
-
-1: /api/Values/GetToken60s				//only dev thing, will be removed
-
-2: /api/Values/GetToken7Days                            //only dev thing, will be removed
+## Summary:
 
 3: /api/Access/GetTokenForThisUser                      //Aka "Login"
 
@@ -41,58 +37,6 @@ Note 7: Username is always the email, ie username and email will always be ident
 
 ---------------------
 
-## 1:
-/api/Values/GetToken60s
-
-POST
-
-{
-
-	"email": "test@test.com",
-
-	 "password": "test" 
-
-}
-
-Returns: 
-
-{
-
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImRldkBkZXYuY29tIiwibmJmIjoxNjI4MTUwNTgyLCJleHAiOjE2Mjg3NTUzODIsImlhdCI6MTYyODE1MDU4Mn0.fOC61qpvlN3iiX-vpyX28pK4ADgtmqpHVvZpT45hNqI
-
-}
-
-STATUS 200 OK
-
-This token is valid for 60 seconds.
-
-------------------------
-## 2:
-
-/api/Values/GetToken7Days
-
-POST
-
-{ 
-
-	"email": "dev@dev.com",
-	 "password": "dev"
-
-}
-
-Returns: 
-
-{
-
-eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6ImRldkBkZXYuY29tIiwibmJmIjoxNjI4MTUwNTgyLCJleHAiOjE2Mjg3NTUzODIsImlhdCI6MTYyODE1MDU4Mn0.fOC61qpvlN3iiX-vpyX28pK4ADgtmqpHVvZpT45hNqI
-
-}
-
-STATUS 200 OK
-
-This token is valid for 7 Days.
-
-------------------------
 
 ## 3:
 
